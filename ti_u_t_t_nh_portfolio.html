@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiêu Tú Tĩnh 蕭秀靜 | Trang Giới Thiệu Cá Nhân</title>
+  <meta name="description" content="Trang giới thiệu cá nhân của Tiêu Tú Tĩnh (蕭秀靜) — 21 tuổi, thông thạo 3 ngôn ngữ Trung - Việt - Quảng Đông, sở hữu chứng chỉ TOCFL B1, Dịch vụ Cửa hàng Cấp C và Ứng dụng Phần mềm Máy tính Cấp C." />
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Be Vietnam Pro & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', '"Noto Sans TC"', 'sans-serif'],
+          },
+          colors: {
+            cream: {
+              50: '#FDFBF7',
+              100: '#F8F3EC',
+              200: '#EFE5D8',
+            },
+            peach: {
+              100: '#FDECE7',
+              300: '#F2A996',
+              400: '#E27D63',
+              500: '#D16247',
+              600: '#B54B32',
+            },
+            sage: {
+              100: '#E7F0EB',
+              500: '#688F7E',
+              600: '#4F7363',
+            },
+            charcoal: {
+              800: '#2E2925',
+              600: '#635850',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FDFBF7;
+      color: #2E2925;
+      overflow-x: hidden;
+    }
+
+    /* Chế độ hiển thị ngôn ngữ: Mặc định Tiếng Việt (lang-vi) */
+    body.lang-vi [data-lang="zh"] { display: none; }
+    body.lang-zh [data-lang="vi"] { display: none; }
+    
+    /* Chế độ Song ngữ (lang-both) */
+    body.lang-both [data-lang="zh"].sub-zh {
+      display: block;
+      font-size: 0.88em;
+      opacity: 0.82;
+      margin-top: 0.25rem;
+      font-weight: 400;
+    }
+    body.lang-both span[data-lang="zh"].inline-zh::before {
+      content: " / ";
+      opacity: 0.45;
+    }
+
+    /* Hiệu ứng nổi nhẹ nhàng cho khung ảnh */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .animate-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+
+    /* Thẻ kính mờ (Glassmorphism) tông ấm */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(239, 229, 216, 0.95);
+      transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .glass-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px -12px rgba(46, 41, 37, 0.12);
+      border-color: #E27D63;
+    }
+
+    /* Căn chỉnh khuôn mặt cho ảnh IMG_6758.jpeg */
+    .avatar-focus {
+      object-fit: cover;
+      object-position: center 20%;
+    }
+  </style>
+</head>
+<body class="lang-vi antialiased selection:bg-peach-400 selection:text-white">
+
+  <!-- Thanh điều hướng trên cùng -->
+  <header class="sticky top-0 z-50 bg-cream-50/85 backdrop-blur-md border-b border-cream-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
+      <!-- Logo / Tên -->
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-full bg-gradient-to-br from-peach-400 to-peach-500 text-white flex items-center justify-center font-bold text-base shadow-sm group-hover:scale-105 transition">
+          T
+        </div>
+        <div class="leading-tight">
+          <span class="font-bold text-charcoal-800 block text-sm sm:text-base">Tiêu Tú Tĩnh</span>
+          <span class="text-xs text-charcoal-600 block">蕭秀靜</span>
+        </div>
+      </a>
+
+      <!-- Menu trên máy tính -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-charcoal-600">
+        <a href="#languages" class="hover:text-peach-500 transition">
+          <span data-lang="vi">Ngôn ngữ</span>
+          <span data-lang="zh" class="inline-zh">語言能力</span>
+        </a>
+        <a href="#certifications" class="hover:text-peach-500 transition">
+          <span data-lang="vi">Chứng chỉ</span>
+          <span data-lang="zh" class="inline-zh">專業證照</span>
+        </a>
+        <a href="#personality-hobbies" class="hover:text-peach-500 transition">
+          <span data-lang="vi">Tính cách & Sở thích</span>
+          <span data-lang="zh" class="inline-zh">性格與興趣</span>
+        </a>
+        <a href="#contact" class="hover:text-peach-500 transition">
+          <span data-lang="vi">Liên hệ</span>
+          <span data-lang="zh" class="inline-zh">聯絡方式</span>
+        </a>
+      </nav>
+
+      <!-- Bộ nút chuyển đổi 3 chế độ ngôn ngữ -->
+      <div class="flex items-center bg-cream-100 p-1 rounded-full border border-cream-200 text-xs font-medium">
+        <button onclick="setLanguage('vi')" id="btn-vi" class="px-2.5 py-1.5 rounded-full transition bg-peach-400 text-white shadow-sm">
+          Tiếng Việt
+        </button>
+        <button onclick="setLanguage('zh')" id="btn-zh" class="px-2.5 py-1.5 rounded-full transition text-charcoal-600 hover:text-charcoal-800">
+          繁體中文
+        </button>
+        <button onclick="setLanguage('both')" id="btn-both" class="px-2.5 py-1.5 rounded-full transition text-charcoal-600 hover:text-charcoal-800">
+          Song ngữ
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Nội dung chính -->
+  <main id="top" class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-20 space-y-20">
+
+    <!-- 1. Hero Section: Ảnh đại diện + Giới thiệu ngắn -->
+    <section class="relative rounded-3xl bg-gradient-to-br from-cream-100 via-peach-100/50 to-sage-100/60 border border-cream-200 p-6 sm:p-12 overflow-hidden shadow-sm">
+      <!-- Hiệu ứng ánh sáng nền -->
+      <div class="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-peach-300/20 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-20 w-80 h-80 rounded-full bg-sage-500/15 blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 flex flex-col-reverse md:flex-row items-center gap-8 md:gap-12">
+        <!-- Cột trái: Thông tin giới thiệu -->
+        <div class="flex-1 text-center md:text-left space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-cream-200 text-xs sm:text-sm font-medium text-peach-500 shadow-xs">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span data-lang="vi">Xin chào! Chào mừng bạn đến với trang của mình</span>
+            <span data-lang="zh" class="inline-zh">你好！歡迎來到我的個人小天地</span>
+          </div>
+
+          <div>
+            <h1 class="text-3xl sm:text-5xl font-bold text-charcoal-800 tracking-tight">
+              Tiêu Tú Tĩnh
+              <span class="block sm:inline text-2xl sm:text-3xl font-semibold text-peach-500 sm:ml-2 mt-1 sm:mt-0">
+                蕭秀靜
+              </span>
+            </h1>
+
+            <!-- Thẻ tóm tắt tuổi & ngôn ngữ -->
+            <div class="mt-3.5 flex flex-wrap items-center justify-center md:justify-start gap-2 text-charcoal-600 font-medium">
+              <span class="inline-flex items-center gap-1.5 bg-white/90 px-3.5 py-1 rounded-full border border-cream-200 text-sm">
+                <i data-lucide="cake" class="w-4 h-4 text-peach-400"></i>
+                <span data-lang="vi">21 tuổi</span>
+                <span data-lang="zh" class="inline-zh">21 歲</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 bg-white/90 px-3.5 py-1 rounded-full border border-cream-200 text-sm">
+                <i data-lucide="languages" class="w-4 h-4 text-sage-500"></i>
+                <span data-lang="vi">Trung · Việt · Quảng Đông</span>
+                <span data-lang="zh" class="inline-zh">中・越・粵三語</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Đoạn giới thiệu bản thân -->
+          <div class="text-charcoal-600 leading-relaxed text-sm sm:text-base max-w-xl mx-auto md:mx-0">
+            <p data-lang="vi">
+              Mình là Tiêu Tú Tĩnh, một cô gái 21 tuổi hòa đồng, vui vẻ, cởi mở và thân thiện. Mình có khả năng giao tiếp trôi chảy 3 ngôn ngữ (Tiếng Trung, Tiếng Việt, Tiếng Quảng Đông) cùng nền tảng vững chắc với chứng chỉ Hoa ngữ TOCFL B1, Kỹ thuật viên Dịch vụ Cửa hàng Cấp C và Ứng dụng Phần mềm Máy tính Cấp C. Ngoài công việc, mình yêu thích bơi lội, du lịch, đan móc len và luôn hào hứng khám phá những điều mới mẻ!
+            </p>
+            <p data-lang="zh" class="sub-zh">
+              我是蕭秀靜，今年 21 歲，性格隨和、開朗愛笑、樂於與人交流。我精通中文、越南語與廣東話三種語言，並考取了華語文能力測驗 TOCFL B1、門市服務丙級技術士證與電腦軟體應用丙級技術士證。平時熱愛游泳、旅遊與鉤針編織，總是充滿熱情地去探索生活中的新事物！
+            </p>
+          </div>
+
+          <!-- Nút điều hướng nhanh -->
+          <div class="pt-2 flex flex-wrap items-center justify-center md:justify-start gap-3">
+            <a href="#certifications" class="px-5 py-2.5 rounded-full bg-peach-400 hover:bg-peach-500 text-white font-medium text-sm shadow-sm transition flex items-center gap-2">
+              <i data-lucide="award" class="w-4 h-4"></i>
+              <span data-lang="vi">Bằng cấp & Chứng chỉ</span>
+              <span data-lang="zh" class="inline-zh">專業證照</span>
+            </a>
+            <a href="#contact" class="px-5 py-2.5 rounded-full bg-white/90 hover:bg-cream-100 text-charcoal-800 border border-cream-200 font-medium text-sm transition flex items-center gap-2">
+              <i data-lucide="send" class="w-4 h-4 text-peach-400"></i>
+              <span data-lang="vi">Kết nối với mình</span>
+              <span data-lang="zh" class="inline-zh">聯絡我</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cột phải: Khung ảnh đại diện IMG_6758.jpeg -->
+        <div class="relative flex flex-col items-center">
+          <div class="relative w-52 h-52 sm:w-64 sm:h-64 rounded-full p-2.5 bg-white/95 shadow-lg border border-cream-200 animate-float">
+            <img
+              id="avatarPreview"
+              src="IMG_6758.jpeg"
+              onerror="this.src='https://placehold.co/500x500/F2A996/2E2925?text=IMG_6758.jpeg'"
+              alt="Tiêu Tú Tĩnh 蕭秀靜"
+              class="w-full h-full rounded-full avatar-focus"
+            />
+            <!-- Nút tải ảnh khác lên để xem trước -->
+            <label for="avatarUpload" title="Tải ảnh khác lên để xem trước / 上傳照片預覽" class="absolute bottom-2.5 right-2.5 w-10 h-10 rounded-full bg-charcoal-800 hover:bg-peach-500 text-white flex items-center justify-center cursor-pointer shadow-md transition">
+              <i data-lucide="camera" class="w-4 h-4"></i>
+              <input type="file" id="avatarUpload" accept="image/*" class="hidden" onchange="previewAvatar(event)" />
+            </label>
+          </div>
+          <span class="mt-3 text-xs text-charcoal-600 bg-white/80 px-3 py-1 rounded-full border border-cream-200">
+            <span data-lang="vi">Ảnh đại diện: IMG_6758.jpeg (Nhấn máy ảnh để thử ảnh khác)</span>
+            <span data-lang="zh" class="inline-zh">點擊相機圖示可預覽替換照片</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Khả năng Ngôn ngữ (3 thứ tiếng) -->
+    <section id="languages" class="space-y-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-bold text-charcoal-800">
+          <span data-lang="vi">Khả Năng Ngôn Ngữ</span>
+          <span data-lang="zh" class="sub-zh text-peach-500">三語溝通能力</span>
+        </h2>
+        <p class="mt-2 text-sm text-charcoal-600">
+          <span data-lang="vi">Thành thạo 3 thứ tiếng, tự tin giao tiếp và làm việc trong môi trường đa văn hóa</span>
+          <span data-lang="zh" class="sub-zh">流利運用三種語言，成為跨文化溝通的溫暖橋樑</span>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Tiếng Trung -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-peach-100 text-peach-600 text-xs font-bold">
+                TOCFL B1
+              </span>
+              <span class="text-2xl">🇹🇼</span>
+            </div>
+            <h3 class="text-xl font-bold text-charcoal-800 pt-1">
+              <span data-lang="vi">Tiếng Trung</span>
+              <span data-lang="zh" class="sub-zh text-charcoal-600">中文 / 華語</span>
+            </h3>
+            <p class="text-sm text-charcoal-600 leading-relaxed">
+              <span data-lang="vi">Sở hữu chứng chỉ năng lực Hoa ngữ TOCFL Cấp B1, nghe nói đọc viết lưu loát trong đời sống, học tập và dịch vụ khách hàng.</span>
+              <span data-lang="zh" class="sub-zh">具備華語文能力測驗進階級（B1）證照，聽說讀寫流利，能自如應對日常與職場溝通。</span>
+            </p>
+          </div>
+          <div class="w-full bg-cream-200 rounded-full h-2 overflow-hidden">
+            <div class="bg-peach-400 h-2 rounded-full" style="width: 88%"></div>
+          </div>
+        </div>
+
+        <!-- Tiếng Việt -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-sage-100 text-sage-600 text-xs font-bold">
+                <span data-lang="vi">Thành thạo / Bản ngữ</span>
+                <span data-lang="zh" class="inline-zh">母語級流利</span>
+              </span>
+              <span class="text-2xl">🇻🇳</span>
+            </div>
+            <h3 class="text-xl font-bold text-charcoal-800 pt-1">
+              <span data-lang="vi">Tiếng Việt</span>
+              <span data-lang="zh" class="sub-zh text-charcoal-600">越南語</span>
+            </h3>
+            <p class="text-sm text-charcoal-600 leading-relaxed">
+              <span data-lang="vi">Giao tiếp tự nhiên, chuẩn xác và giàu cảm xúc; có khả năng hỗ trợ phiên dịch song ngữ Trung – Việt hiệu quả.</span>
+              <span data-lang="zh" class="sub-zh">道地流暢的越南語表達能力，能協助中越雙向溝通、翻譯與貼心的客戶服務。</span>
+            </p>
+          </div>
+          <div class="w-full bg-cream-200 rounded-full h-2 overflow-hidden">
+            <div class="bg-sage-500 h-2 rounded-full" style="width: 100%"></div>
+          </div>
+        </div>
+
+        <!-- Tiếng Quảng Đông -->
+        <div class="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-amber-100 text-amber-700 text-xs font-bold">
+                <span data-lang="vi">Giao tiếp trôi chảy</span>
+                <span data-lang="zh" class="inline-zh">流利溝通</span>
+              </span>
+              <span class="text-2xl">🇭🇰</span>
+            </div>
+            <h3 class="text-xl font-bold text-charcoal-800 pt-1">
+              <span data-lang="vi">Tiếng Quảng Đông</span>
+              <span data-lang="zh" class="sub-zh text-charcoal-600">廣東話</span>
+            </h3>
+            <p class="text-sm text-charcoal-600 leading-relaxed">
+              <span data-lang="vi">Sử dụng tiếng Quảng Đông tự nhiên trong giao tiếp hàng ngày, dễ dàng tạo thiện cảm với bạn bè và khách hàng nói tiếng Quảng.</span>
+              <span data-lang="zh" class="sub-zh">能以親切自然的廣東話交流，迅速拉近與粵語區朋友及顧客的距離。</span>
+            </p>
+          </div>
+          <div class="w-full bg-cream-200 rounded-full h-2 overflow-hidden">
+            <div class="bg-amber-500 h-2 rounded-full" style="width: 85%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Bằng cấp & Chứng chỉ -->
+    <section id="certifications" class="space-y-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-bold text-charcoal-800">
+          <span data-lang="vi">Bằng Cấp & Chứng Chỉ</span>
+          <span data-lang="zh" class="sub-zh text-peach-500">專業證照與檢定</span>
+        </h2>
+        <p class="mt-2 text-sm text-charcoal-600">
+          <span data-lang="vi">Các chứng chỉ năng lực ngôn ngữ và kỹ thuật viên chuyên môn đã đạt được</span>
+          <span data-lang="zh" class="sub-zh">紮實的華語認證與國家技術士技能檢定</span>
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Chứng chỉ 1: TOCFL B1 -->
+        <div class="glass-card rounded-2xl p-6 border-t-4 border-t-peach-400 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <div class="p-2.5 rounded-xl bg-peach-100 text-peach-500">
+              <i data-lucide="book-open-check" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-cream-100 text-charcoal-600">
+              <span data-lang="vi">Ngoại ngữ</span>
+              <span data-lang="zh" class="inline-zh">語言檢定</span>
+            </span>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg text-charcoal-800">
+              <span data-lang="vi">Chứng chỉ năng lực Hoa ngữ TOCFL Cấp B1</span>
+              <span data-lang="zh" class="sub-zh text-peach-600">華語文能力測驗 TOCFL B1 證照</span>
+            </h3>
+            <p class="mt-2 text-sm text-charcoal-600 leading-relaxed">
+              <span data-lang="vi">Chứng nhận trình độ Hoa ngữ Trung cấp (B1), khẳng định khả năng đọc hiểu văn bản và giao tiếp tiếng Trung chuyên nghiệp.</span>
+              <span data-lang="zh" class="sub-zh">通過國家華語測驗推動工作委員會進階級 B1 認證，具備完善的華語理解與職場表達能力。</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Chứng chỉ 2: Dịch vụ Cửa hàng Cấp C -->
+        <div class="glass-card rounded-2xl p-6 border-t-4 border-t-sage-500 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <div class="p-2.5 rounded-xl bg-sage-100 text-sage-600">
+              <i data-lucide="store" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-cream-100 text-charcoal-600">
+              <span data-lang="vi">Kỹ năng nghề</span>
+              <span data-lang="zh" class="inline-zh">技術士證</span>
+            </span>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg text-charcoal-800">
+              <span data-lang="vi">Chứng chỉ Kỹ thuật viên Dịch vụ Cửa hàng Cấp C</span>
+              <span data-lang="zh" class="sub-zh text-sage-600">門市服務丙級技術士證</span>
+            </h3>
+            <p class="mt-2 text-sm text-charcoal-600 leading-relaxed">
+              <span data-lang="vi">Thành thạo nghiệp vụ vận hành cửa hàng, tác phong tiếp đón khách hàng chuyên nghiệp, trưng bày hàng hóa và xử lý tình huống.</span>
+              <span data-lang="zh" class="sub-zh">具備零售門市營運、顧客接待禮儀、商品陳列、收銀作業與顧客關係維護等專業實務技能。</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Chứng chỉ 3: Ứng dụng Phần mềm Máy tính Cấp C -->
+        <div class="glass-card rounded-2xl p-6 border-t-4 border-t-amber-500 space-y-3.5">
+          <div class="flex items-center justify-between">
+            <div class="p-2.5 rounded-xl bg-amber-100 text-amber-600">
+              <i data-lucide="laptop" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-cream-100 text-charcoal-600">
+              <span data-lang="vi">Tin học</span>
+              <span data-lang="zh" class="inline-zh">資訊技能</span>
+            </span>
+          </div>
+          <div>
+            <h3 class="font-bold text-lg text-charcoal-800">
+              <span data-lang="vi">Chứng chỉ Kỹ thuật viên Ứng dụng Phần mềm Máy tính Cấp C</span>
+              <span data-lang="zh" class="sub-zh text-amber-700">電腦軟體應用丙級技術士證</span>
+            </h3>
+            <p class="mt-2 text-sm text-charcoal-600 leading-relaxed">
+              <span data-lang="vi">Sử dụng thành thạo các phần mềm tin học văn phòng, soạn thảo văn bản, xử lý bảng tính dữ liệu và quản lý thông tin hiệu quả.</span>
+              <span data-lang="zh" class="sub-zh">熟練掌握文書處理、試算表數據整理與辦公室軟體高效應用，具備紮實數位行政能力。</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Tính cách & Sở thích -->
+    <section id="personality-hobbies" class="space-y-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-bold text-charcoal-800">
+          <span data-lang="vi">Tính Cách & Sở Thích</span>
+          <span data-lang="zh" class="sub-zh text-peach-500">個人性格與生活興趣</span>
+        </h2>
+        <p class="mt-2 text-sm text-charcoal-600">
+          <span data-lang="vi">Hòa đồng, vui vẻ, cởi mở và thân thiện — luôn tận hưởng từng khoảnh khắc trong cuộc sống</span>
+          <span data-lang="zh" class="sub-zh">性格隨和、開朗愛笑、樂於與人交流 — 在運動、手作與旅行中累積生活能量</span>
+        </p>
+      </div>
+
+      <!-- Banner Tính cách nổi bật -->
+      <div class="glass-card rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row items-center gap-5 bg-gradient-to-r from-peach-100/60 via-white/80 to-cream-100/60">
+        <div class="w-14 h-14 rounded-2xl bg-peach-400 text-white flex items-center justify-center shrink-0 shadow-sm">
+          <i data-lucide="smile" class="w-7 h-7"></i>
+        </div>
+        <div class="text-center sm:text-left space-y-1">
+          <h3 class="text-lg sm:text-xl font-bold text-charcoal-800">
+            <span data-lang="vi">Hòa đồng · Vui vẻ · Cởi mở & Thân thiện</span>
+            <span data-lang="zh" class="sub-zh text-peach-600">性格隨和 · 開朗愛笑 · 樂於與人交流</span>
+          </h3>
+          <p class="text-sm text-charcoal-600 leading-relaxed">
+            <span data-lang="vi">Mình dễ dàng hòa nhập với tập thể mới, luôn lắng nghe và lan tỏa năng lượng tích cực đến mọi người xung quanh trong cả học tập, công việc lẫn cuộc sống hàng ngày.</span>
+            <span data-lang="zh" class="sub-zh">面對新環境總能快速融入，樂於傾聽與分享，無論在工作團隊或日常生活中都能帶來溫暖正向的氛圍。</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- 4 Sở thích cá nhân -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <!-- Bơi lội -->
+        <div class="glass-card rounded-2xl p-5 space-y-3 group">
+          <div class="w-12 h-12 rounded-2xl bg-sky-100 text-sky-600 flex items-center justify-center group-hover:scale-110 transition">
+            <i data-lucide="waves" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-charcoal-800">
+            <span data-lang="vi">Bơi lội</span>
+            <span data-lang="zh" class="sub-zh text-sky-600">游泳</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-charcoal-600 leading-relaxed">
+            <span data-lang="vi">Thả mình trong làn nước mát giúp rèn luyện sức khỏe, giải tỏa căng thẳng và giữ tinh thần luôn sảng khoái.</span>
+            <span data-lang="zh" class="sub-zh">享受在水裡自由自在的感覺，透過游泳保持健康活力與好心情。</span>
+          </p>
+        </div>
+
+        <!-- Du lịch -->
+        <div class="glass-card rounded-2xl p-5 space-y-3 group">
+          <div class="w-12 h-12 rounded-2xl bg-peach-100 text-peach-500 flex items-center justify-center group-hover:scale-110 transition">
+            <i data-lucide="plane" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-charcoal-800">
+            <span data-lang="vi">Du lịch</span>
+            <span data-lang="zh" class="sub-zh text-peach-500">旅遊</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-charcoal-600 leading-relaxed">
+            <span data-lang="vi">Yêu thích những chuyến đi đến vùng đất mới để ngắm cảnh đẹp, thưởng thức ẩm thực và trải nghiệm văn hóa địa phương.</span>
+            <span data-lang="zh" class="sub-zh">喜歡走訪不同城市與風景，體驗各地特色美食與多元風土人情。</span>
+          </p>
+        </div>
+
+        <!-- Đan móc len -->
+        <div class="glass-card rounded-2xl p-5 space-y-3 group">
+          <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-500 flex items-center justify-center group-hover:scale-110 transition">
+            <i data-lucide="heart" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-charcoal-800">
+            <span data-lang="vi">Đan móc len</span>
+            <span data-lang="zh" class="sub-zh text-rose-500">鉤針編織</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-charcoal-600 leading-relaxed">
+            <span data-lang="vi">Tỉ mỉ đan móc từng món đồ thủ công nhỏ xinh, giúp rèn luyện sự kiên nhẫn, khéo léo và gửi gắm yêu thương.</span>
+            <span data-lang="zh" class="sub-zh">一針一線編織出可愛的手作小物與溫暖心意，培養專注力與耐心。</span>
+          </p>
+        </div>
+
+        <!-- Khám phá những điều mới mẻ -->
+        <div class="glass-card rounded-2xl p-5 space-y-3 group">
+          <div class="w-12 h-12 rounded-2xl bg-sage-100 text-sage-600 flex items-center justify-center group-hover:scale-110 transition">
+            <i data-lucide="compass" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-charcoal-800">
+            <span data-lang="vi">Khám phá điều mới mẻ</span>
+            <span data-lang="zh" class="sub-zh text-sage-600">探索新事物</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-charcoal-600 leading-relaxed">
+            <span data-lang="vi">Luôn tò mò và hào hứng học hỏi kỹ năng mới, sẵn sàng bước ra khỏi vùng an toàn để trải nghiệm cuộc sống.</span>
+            <span data-lang="zh" class="sub-zh">永遠保持好奇心，樂於嘗試新技能與新挑戰，讓每一天都充滿驚喜。</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Liên hệ & Tải file HTML để đưa lên GitHub Pages -->
+    <section id="contact" class="rounded-3xl bg-gradient-to-br from-cream-100 to-peach-100/60 border border-cream-200 p-6 sm:p-10 text-center space-y-6">
+      <div class="max-w-xl mx-auto space-y-2">
+        <h2 class="text-2xl sm:text-3xl font-bold text-charcoal-800">
+          <span data-lang="vi">Rất vui được làm quen với bạn!</span>
+          <span data-lang="zh" class="sub-zh text-peach-500">很高興認識你！</span>
+        </h2>
+        <p class="text-sm text-charcoal-600">
+          <span data-lang="vi">Dù là cơ hội công việc, giao lưu 3 ngôn ngữ hay chia sẻ về đan móc len và du lịch, đừng ngần ngại liên hệ với mình nhé!</span>
+          <span data-lang="zh" class="sub-zh">無論是工作機會、三語交流，或是想聊聊鉤針編織與旅遊，都歡迎隨時聯繫我。</span>
+        </p>
+      </div>
+
+      <!-- Các nút liên hệ -->
+      <div class="flex flex-wrap items-center justify-center gap-3">
+        <a href="mailto:tieututinh@example.com" class="px-5 py-2.5 rounded-full bg-white hover:bg-peach-400 hover:text-white text-charcoal-800 border border-cream-200 text-sm font-medium transition flex items-center gap-2 shadow-xs">
+          <i data-lucide="mail" class="w-4 h-4"></i>
+          <span>Email</span>
+        </a>
+        <button onclick="showToast('Bạn có thể gắn link Facebook của mình vào thẻ <a> trong phần Liên hệ nhé!')" class="px-5 py-2.5 rounded-full bg-white hover:bg-peach-400 hover:text-white text-charcoal-800 border border-cream-200 text-sm font-medium transition flex items-center gap-2 shadow-xs">
+          <i data-lucide="facebook" class="w-4 h-4"></i>
+          <span>Facebook</span>
+        </button>
+        <button onclick="showToast('Bạn có thể gắn link Instagram của mình vào thẻ <a> trong phần Liên hệ nhé!')" class="px-5 py-2.5 rounded-full bg-white hover:bg-peach-400 hover:text-white text-charcoal-800 border border-cream-200 text-sm font-medium transition flex items-center gap-2 shadow-xs">
+          <i data-lucide="instagram" class="w-4 h-4"></i>
+          <span>Instagram</span>
+        </button>
+      </div>
+
+      <!-- Công cụ tải file index.html cho GitHub Pages -->
+      <div class="pt-5 border-t border-cream-200 flex flex-col items-center gap-3">
+        <p class="text-xs text-charcoal-600 max-w-lg">
+          <span data-lang="vi">💡 <strong>Mẹo đăng lên GitHub Pages:</strong> Đặt file <code>index.html</code> và file ảnh <code>IMG_6758.jpeg</code> vào cùng một thư mục trên GitHub Repository của bạn.</span>
+          <span data-lang="zh" class="sub-zh">💡 <strong>GitHub Pages 發布提示：</strong>請將 <code>index.html</code> 與照片 <code>IMG_6758.jpeg</code> 放在同一個資料夾中上傳即可顯示照片。</span>
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-2.5">
+          <button onclick="downloadHtmlFile(false)" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-charcoal-800 hover:bg-peach-500 text-white text-xs font-medium transition shadow-xs">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span data-lang="vi">Tải index.html (giữ link IMG_6758.jpeg)</span>
+            <span data-lang="zh" class="inline-zh">下載 index.html（保留檔名路徑）</span>
+          </button>
+          <button onclick="downloadHtmlFile(true)" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white hover:bg-cream-100 text-charcoal-800 border border-cream-200 text-xs font-medium transition shadow-xs">
+            <i data-lucide="file-code" class="w-3.5 h-3.5 text-peach-500"></i>
+            <span data-lang="vi">Tải index.html (nhúng sẵn ảnh đã tải lên)</span>
+            <span data-lang="zh" class="inline-zh">下載 index.html（內嵌預覽照片）</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Chân trang -->
+  <footer class="border-t border-cream-200 py-6 text-center text-xs text-charcoal-600">
+    <p>© 2026 Tiêu Tú Tĩnh · 蕭秀靜. All rights reserved.</p>
+  </footer>
+
+  <!-- Hộp thông báo nhẹ (Toast) -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-charcoal-800 text-white text-xs sm:text-sm px-4 py-3 rounded-2xl shadow-lg flex items-center gap-2.5 max-w-xs sm:max-w-sm">
+    <i data-lucide="sparkles" class="w-4 h-4 text-peach-300 shrink-0"></i>
+    <span id="toastMessage">Thông báo</span>
+  </div>
+
+  <script>
+    // Khởi tạo bộ icon Lucide
+    lucide.createIcons();
+
+    // Lưu trạng thái ảnh nếu người dùng tải ảnh mới lên để xem trước
+    let customUploadedDataUrl = null;
+
+    // Chuyển đổi 3 chế độ ngôn ngữ: 'vi' (Mặc định) | 'zh' | 'both'
+    function setLanguage(lang) {
+      document.body.classList.remove('lang-vi', 'lang-zh', 'lang-both');
+      document.body.classList.add('lang-' + lang);
+      document.documentElement.lang = lang === 'zh' ? 'zh-Hant' : 'vi';
+
+      const buttons = {
+        vi: document.getElementById('btn-vi'),
+        zh: document.getElementById('btn-zh'),
+        both: document.getElementById('btn-both')
+      };
+
+      Object.keys(buttons).forEach(key => {
+        if (key === lang) {
+          buttons[key].className = 'px-2.5 py-1.5 rounded-full transition bg-peach-400 text-white shadow-sm';
+        } else {
+          buttons[key].className = 'px-2.5 py-1.5 rounded-full transition text-charcoal-600 hover:text-charcoal-800';
+        }
+      });
+    }
+
+    // Xem trước ảnh đại diện khi người dùng chọn file từ máy
+    function previewAvatar(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        customUploadedDataUrl = e.target.result;
+        document.getElementById('avatarPreview').src = customUploadedDataUrl;
+        showToast('Đã cập nhật ảnh xem trước! Bạn có thể bấm nút tải xuống bên dưới để lưu file.');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    // Hiển thị thông báo Toast
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toastMessage');
+      toastMsg.textContent = msg;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 4200);
+    }
+
+    // Tải file index.html hoàn chỉnh để đưa lên GitHub Pages
+    function downloadHtmlFile(embedImage) {
+      const cloneDoc = document.documentElement.cloneNode(true);
+      const imgEl = cloneDoc.querySelector('#avatarPreview');
+
+      // Nếu chọn giữ đường dẫn gốc IMG_6758.jpeg (khuyên dùng cho GitHub)
+      if (!embedImage && imgEl) {
+        imgEl.setAttribute('src', 'IMG_6758.jpeg');
+      } else if (embedImage && customUploadedDataUrl && imgEl) {
+        imgEl.setAttribute('src', customUploadedDataUrl);
+      }
+
+      // Ẩn thanh toast nếu đang mở khi xuất file
+      const toastEl = cloneDoc.querySelector('#toast');
+      if (toastEl) {
+        toastEl.classList.add('translate-y-24', 'opacity-0');
+      }
+
+      const htmlContent = '<!DOCTYPE html>\n' + cloneDoc.outerHTML;
+      const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'index.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      showToast(embedImage 
+        ? 'Đã tải xuống index.html kèm ảnh nhúng sẵn!' 
+        : 'Đã tải xuống index.html (đường dẫn IMG_6758.jpeg). Hãy đặt 2 file cùng thư mục trên GitHub nhé!');
+    }
+  </script>
+</body>
+</html>
